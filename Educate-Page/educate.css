@@ -1,0 +1,322 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #d2e8c9;
+}
+
+/* Navigation Bar Styles */
+.navbar {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: #12451d;
+    /* Dark green background */
+    color: white;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.navbar-links {
+    width: fit-content;
+}
+
+.navbar-links ul {
+    margin: 0px;
+    padding: 0px;
+    display: flex;
+}
+
+.navbar-links li {
+    list-style: none;
+}
+
+.navbar-links li a {
+    position: relative;
+    text-decoration: none;
+    color: white;
+    padding-left: 25px;
+    padding-right: 25px;
+    padding-top: 15px;
+    padding-bottom: 15px;
+    display: block;
+}
+
+.navbar-links li a::after {
+    content: '🌻';
+    position: absolute;
+    bottom: -3px;
+    left: 114%;
+    transform: translateX(-50%) scale(0);
+    transition: transform 0.3s ease;
+    z-index: 1;
+}
+
+.navbar-links li a::before {
+    content: '🌱';
+    position: absolute;
+    bottom: -10px;
+    Right: 93%;
+    transform: translateX(-50%) scale(0);
+    transition: transform 0.3s ease;
+    z-index: 1;
+}
+
+.navbar-links li a:hover::after {
+    transform: translateX(-50%) scale(1.5);
+    transition-delay: 0.2s;
+}
+
+
+.navbar-links li a:hover::before {
+    transform: translateX(-50%) scale(1.0);
+    transition-delay: 1s;
+}
+
+/* Navigation Hover Effect */
+.navbar-links li a:hover {
+    background-color: #d2e8c9;
+    color: #12451d;
+}
+
+.navbar-header {
+    display: none;
+    /* Hidden on desktop */
+}
+
+.navbar-toggle {
+    display: none;
+    /* Hidden on desktop */
+    cursor: pointer;
+    padding: 10px;
+}
+
+.navbar-toggle .bar {
+    display: block;
+    width: 25px;
+    height: 3px;
+    margin: 5px auto;
+    background-color: white;
+    transition: all 0.3s ease-in-out;
+}
+
+/* Global Link and List Styles */
+a {
+    text-decoration: none;
+}
+
+ul {
+    list-style: none;
+}
+
+@media (max-width: 768px) {
+
+    /* Hamburger menu visible ONLY on mobile */
+    .navbar-toggle {
+        display: block;
+        transform: scale(0.85);
+    }
+
+    /* Initially hide links on mobile */
+    .navbar-links {
+        display: none;
+        width: 100%;
+        transition: all 0.3s ease-in-out;
+    }
+
+    /* When menu is active */
+    .navbar-links.active {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .navbar {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 0;
+    }
+
+    .navbar-header {
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 0px 15px;
+    }
+
+    .navbar-links ul {
+        padding: 10px;
+        font-size: 0.95rem;
+    }
+
+    .navbar-links li {
+        text-align: center;
+        width: 100%;
+    }
+
+    .navbar-links li a {
+        padding: 15px;
+        width: 100%;
+        display: block;
+    }
+
+    /* Animation for hamburger icon */
+    .navbar-toggle.active .bar:nth-child(1) {
+        transform: translateY(8px) rotate(45deg);
+    }
+
+    .navbar-toggle.active .bar:nth-child(2) {
+        opacity: 0;
+    }
+
+    .navbar-toggle.active .bar:nth-child(3) {
+        transform: translateY(-8px) rotate(-45deg);
+    }
+}
+
+a {
+    text-decoration: none;
+}
+
+ul {
+    list-style: none;
+}
+
+#construction {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 40px;
+    color: #12451d;
+}
+
+/* BLOG 
+#construction {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 40px;
+    color: #12451d;
+}
+
+/* BLOG 
+#blog {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 40px;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.blog-heading {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.blog-heading span {
+    color: #1b5528;
+}
+
+.blog-heading h2 {
+    font-size: 39px;
+    color: #2b2b2b;
+    font-weight: 600;
+}
+
+.blog-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 20px 0px;
+    flex-wrap: wrap;
+}
+
+.blog-box {
+    width: 480px;
+    background-color: #ffffff;
+    border: 2px solid #ececec;
+    margin: 5px;
+}
+
+.blog-img {
+    width: 100%;
+    height: auto;
+
+}
+
+.blog-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.blog-text {
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+}
+
+.blog-text span {
+    font-size: 15px;
+    color: #f33c3c;
+}
+
+.blog-text .blog-title {
+    font-size: 20px;
+    font-weight: 500;
+    color: #272727;
+}
+
+.blog-text .blog-title:hover {
+    color: #f33c3c;
+    transition: all ease 0.3s;
+}
+
+.search-container {
+    display: flex;
+    width: 100%;
+    max-width: 700px;
+    margin: 0.5rem auto;
+    padding: 0.5rem;
+    background-color: #ffffff;
+    border-radius: 30px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.search-container input {
+    flex: 1;
+    border: none;
+    padding: 0.75rem 1rem;
+    border-radius: 30px;
+    font-size: 1rem;
+    outline: none;
+}
+
+.search-container input::placeholder {
+    color: #a9a9a9;
+}
+
+.search-container button {
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 0 1rem;
+    gap: 0.5rem;
+}
+
+.search-container button img {
+    width: 20px;
+    height: 20px;
+    gap: 0.5rem;
+}
+
+*/

@@ -1,0 +1,458 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #cddec8;
+}
+
+/* Navigation Bar Styles */
+.navbar {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: #12451d;
+    /* Dark green background */
+    color: white;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.navbar-links {
+    width: fit-content;
+}
+
+.navbar-links ul {
+    margin: 0px;
+    padding: 0px;
+    display: flex;
+}
+
+.navbar-links li {
+    list-style: none;
+}
+
+.navbar-links li a {
+    position: relative;
+    text-decoration: none;
+    color: white;
+    padding-left: 25px;
+    padding-right: 25px;
+    padding-top: 15px;
+    padding-bottom: 15px;
+    display: block;
+}
+
+.navbar-links li a::after {
+    content: '🌻';
+    position: absolute;
+    bottom: -3px;
+    left: 114%;
+    transform: translateX(-50%) scale(0);
+    transition: transform 0.3s ease;
+    z-index: 1;
+}
+
+.navbar-links li a::before {
+    content: '🌱';
+    position: absolute;
+    bottom: -10px;
+    Right: 93%;
+    transform: translateX(-50%) scale(0);
+    transition: transform 0.3s ease;
+    z-index: 1;
+}
+
+.navbar-links li a:hover::after {
+    transform: translateX(-50%) scale(1.5);
+    transition-delay: 0.2s;
+}
+
+
+.navbar-links li a:hover::before {
+    transform: translateX(-50%) scale(1.0);
+    transition-delay: 1s;
+}
+
+/* Navigation Hover Effect */
+.navbar-links li a:hover {
+    background-color: #d2e8c9;
+    color: #12451d;
+}
+
+.navbar-header {
+    display: none;
+    /* Hidden on desktop */
+}
+
+.navbar-toggle {
+    display: none;
+    /* Hidden on desktop */
+    cursor: pointer;
+    padding: 10px;
+}
+
+.navbar-toggle .bar {
+    display: block;
+    width: 25px;
+    height: 3px;
+    margin: 5px auto;
+    background-color: white;
+    transition: all 0.3s ease-in-out;
+}
+
+/* Global Link and List Styles */
+a {
+    text-decoration: none;
+}
+
+ul {
+    list-style: none;
+}
+
+/* Add hamburger menu styles */
+.navbar-header {
+    display: none;
+    /* Hidden on desktop */
+}
+
+.navbar-toggle {
+    display: none;
+    /* Hidden on desktop */
+    cursor: pointer;
+    padding: 10px;
+}
+
+.navbar-toggle .bar {
+    display: block;
+    width: 25px;
+    height: 3px;
+    margin: 5px auto;
+    background-color: white;
+    transition: all 0.3s ease-in-out;
+}
+
+/* Hero Section Styles */
+.hero-section {
+    position: relative;
+    background-image: url('MapImage.webp');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 33vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Semi-transparent overlay for hero title */
+.hero-overlay {
+    background-color: rgba(255, 255, 255, 0.7);
+    width: 380px;
+    height: 160px;
+    padding: 20px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-title {
+    font-size: 35px;
+    color: #12451d;
+    text-align: center;
+}
+
+/* HTML button container */
+#buttonContainer {
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    justify-content: center;
+    gap: 8px;
+    margin-bottom: 10px;
+    right: 10px;
+    top: 190px;
+
+}
+
+/* HTML button container */
+#buttonContainer {
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    justify-content: center;
+    gap: 8px;
+    margin-bottom: 10px;
+    right: 10px;
+    top: 190px;
+
+}
+
+.custom-button {
+    padding: 10px 10px;
+    font-size: 14px;
+    border: none;
+    border-radius: 15px;
+    cursor: pointer;
+    box-shadow: 1px 1px 1px #8e873c;
+    z-index: 10;
+    width: 170px;
+    height: 40px;
+    background-color: #6fa886;
+    color: #fbfbfe;
+
+}
+
+/* .custom-button {
+    padding: 10px 10px;
+    font-size: 14px;
+    border: none;
+    border-radius: 15px;
+    cursor: pointer;
+    box-shadow: 1px 1px 1px #8e873c;
+    z-index: 10;
+    width: 170px;
+    height: 40px;
+    background-color: rgb(255, 245, 133);
+    color: #12451d
+} */
+
+/* .produce-button {
+    background-color: #BED8BA;
+    color: #12451d;
+    border: 10px #12451d;
+}
+
+.profile-button {
+    background-color: #BED8BA;
+    color: #12451d;
+}
+
+.newSite-button {
+    background-color: #BED8BA;
+}
+
+.removeSite-button {
+    background-color: #BED8BA;
+} */
+
+.popup-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.popup-content {
+    position: relative;
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    width: 90%;
+    text-align: center;
+}
+
+#updateBtn {
+    display: block;
+    margin: 10px auto;
+}
+
+.close-btn {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background-color: white;
+    color: black;
+    border: 1px solid black;
+    padding: 5px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#produceSearchContainer {
+    flex-direction: column;
+    position: absolute;
+    justify-content: center;
+    margin-bottom: 10px;
+    left: 15px;
+    top: 102px;
+}
+
+.search-wrapper {
+    position: relative;
+    width: 240px;
+}
+
+#produceInput {
+    background-color: rgba(219, 238, 222, 0.8);
+    bottom: 40vh;
+    left: 10px;
+    padding: 10px 10px;
+    font-size: 14px;
+    border: 1px solid #289c41;
+    border-radius: 15px;
+    z-index: 10;
+    width: 240px;
+    height: 40px;
+}
+
+#produceSearch-Button {
+    background-image: url('apple-fruit-icon.png');
+    background-color: rgba(219, 238, 222, 0.8);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    width: 30px;
+    height: 30px;
+    border: none;
+    cursor: pointer;
+    position: absolute;
+    top: 5px;
+    right: 5px;
+}
+
+#produceClear-Button {
+    background-image: url('close-line-icon.png');
+    background-color: rgba(219, 238, 222, 0.8);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    width: 15px;
+    height: 15px;
+    border: none;
+    cursor: pointer;
+    position: absolute;
+    top: 13px;
+    right: 42px;
+}
+
+/* adjust the width of the layer list */
+.esri-layer-list {
+    width: 240px !important;
+    margin-top: 60px !important;
+}
+
+
+
+#viewDiv {
+    position: relative;
+    padding: 0;
+    margin: 0 auto;
+    margin-top: 0px;
+    height: 90vh;
+    width: 100%;
+}
+
+/* #viewDiv {
+    padding: 0;
+    margin: 0 auto;
+    margin-top: 10px;
+    height: 55vh;
+    width: 75%;
+    border: 2px solid #ccc;
+} */
+
+/* html,
+body,
+#viewDiv {
+    padding: 0;
+    margin: 0;
+    height: 100%;
+    width: 100%;
+} */
+
+@media (max-width: 768px) {
+
+    #buttonContainer {
+        top: 80%;
+        gap: 5px;
+        left: 15px;
+    }
+
+    .custom-button {
+        width: 150px;
+        height: 35px;
+        font-size: 13px;
+        padding: 8px;
+    }
+
+    .esri-layer-list {
+        width: 180px !important;
+        height: 180px !important;
+        font-size: 11px !important;
+        margin-top: 5px !important;
+    }
+
+    /* Hamburger menu visible ONLY on mobile */
+    .navbar-toggle {
+        display: block;
+        transform: scale(0.85);
+    }
+
+    /* Initially hide links on mobile */
+    .navbar-links {
+        display: none;
+        width: 100%;
+        transition: all 0.3s ease-in-out;
+    }
+
+    /* When menu is active */
+    .navbar-links.active {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .navbar {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 0;
+    }
+
+    .navbar-header {
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 0px 15px;
+    }
+
+    .navbar-links ul {
+        padding: 10px;
+        /* Reduced padding for navbar items */
+        font-size: 0.95rem;
+        /* Slightly smaller text */
+    }
+
+    .navbar-links li {
+        text-align: center;
+        width: 100%;
+    }
+
+    .navbar-links li a {
+        padding: 15px;
+        width: 100%;
+        display: block;
+    }
+
+    /* Animation for hamburger icon */
+    .navbar-toggle.active .bar:nth-child(1) {
+        transform: translateY(8px) rotate(45deg);
+    }
+
+    .navbar-toggle.active .bar:nth-child(2) {
+        opacity: 0;
+    }
+
+    .navbar-toggle.active .bar:nth-child(3) {
+        transform: translateY(-8px) rotate(-45deg);
+    }
+}

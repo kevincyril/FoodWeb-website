@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <!-- Basic meta tags for character encoding and responsive viewport -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Food Web" />
+  <meta property="og:image" content="assets/favicon.ico" type="image/x-icon" />
+  <link rel="icon" href="assets/siteicon.ico" type="image/x-icon">
+  <!--<meta property="og:url" content="link">-->
+  <title>Food Web</title>
+
+  <!-- External CSS and JavaScript files -->
+  <link href="index.css" rel="stylesheet">
+  <script src="index.js" defer></script>
+
+  <!-- ArcGIS API for JavaScript CSS file -->
+  <link rel="stylesheet" href="https://js.arcgis.com/4.31/esri/themes/light/main.css" />
+</head>
+
+<body>
+  <!-- Navigation Bar -->
+  <nav class="navbar">
+    <div class="navbar-header">
+      <div class="navbar-toggle">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </div>
+    </div>
+    <div class="navbar-links">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="Map-Page/map.html">Map</a></li>
+        <li><a href="Connect-Page/connect.html">Calendar</a></li>
+        <li><a href="Projects-Page/project.html">Projects</a></li>
+        <li><a href="Educate-Page/educate.html">Educate</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero Section with Background Image -->
+  <div class="hero-section">
+    <div class="hero-overlay">
+      <h1 class="hero-title">Food Web</h1>
+    </div>
+  </div>
+
+  <!-- Main Content Area -->
+  <div class="main-content">
+    <!-- Mission Section -->
+    <section class="mission-section">
+      <h2 class="mission-title">Our Mission</h2>
+      <p class="mission-description">
+        Food Web is an initiative dedicated to connecting communities with their local food systems and building a network of local producers, gardeners, distributors, volunteers, and community members.
+      </p>
+
+      <h3 class="priorities-title">Our Priorities</h3>
+      <ul class="priorities-list">
+        <li>Increase access to local fresh food</li>
+        <li>Reduce food miles & uplift local producers</li>
+        <li>Combat food waste and food insecurity</li>
+        <li>Increase engagement in the local food system & volunteer turnout at community gardens</li>
+        <li>Facilitate resource-sharing and collaboration among farmers, gardeners, farmers markets, and food banks
+        </li>
+        <li>Educate the community about sustainable food systems and regenerative farming</li>
+      </ul>
+    </section>
+
+    <!-- Buttons Section -->
+    <div class="buttons-section">
+      <a href="./Map-Page/map.html" class="styled-button">
+        <img src="assets/location-icon.svg" alt="Location icon" class="button-icon">
+        <span>Explore Your Local Food System</span>
+      </a>
+
+      <a href="./Connect-Page/connect.html" class="styled-button">
+        <img src="assets/tools-icon.svg" alt="Tools icon" class="button-icon">
+        <span>Attend Events & Workshops</span>
+      </a>
+
+      <a href="./Educate-Page/educate.html" class="styled-button">
+        <img src="assets/produce-icon.svg" alt="Education icon" class="button-icon">
+        <span>Learn About Sustainable Gardening</span>
+      </a>
+      <a href="https://join.slack.com/t/food-web/shared_invite/zt-30ngo8ktg-AedgakrlhhP~nrNAZXPChw"
+        class="slack-button">
+        <img src="assets/slack-new-logo.svg" alt="Slack icon" class="button-icon">
+        <span>Join Our Slack Community</span>
+      </a>
+    </div>
+  </div>
+
+  <section class="gallery-section">
+    <h2>Our Community in Action</h2>
+    <div class="gallery-container">
+      <div class="gallery-track">
+        <div class="gallery-slide">
+          <img src="pictures/IMG_1125.webp" alt="In action">
+        </div>
+        <div class="gallery-slide">
+          <img src="pictures/20240914_091440.webp" alt="In action">
+        </div>
+        <div class="gallery-slide">
+          <img src="pictures/IMG_6385.jpg" alt="In action">
+        </div>
+        <div class="gallery-slide">
+          <img src="pictures/WhatsApp_Image_2025-02-19_at_19.42.49_0e9932d1.webp" alt="In Action">
+        </div>
+        <div class="gallery-slide">
+          <img src="pictures/IMG_1515.webp" alt="In Action">
+        </div>
+        <!-- Add more slides as needed -->
+      </div>
+    </div>
+    <div class="gallery-controls">
+      <button class="gallery-btn prev-btn">&lt;</button>
+      <div class="gallery-dots"></div>
+      <button class="gallery-btn next-btn">&gt;</button>
+    </div>
+  </section>
+
+  <!-- Separate Footer Section -->
+  <footer class="footer-section">
+    <section class="story-section">
+      <img src="assets/logo.svg" alt="Food Web Logo" class="story-logo">
+      <h2>Our Story</h2>
+      <p>Food Web began with two ASU students and passionate gardeners who started volunteering at Encounter Farm and found a home in the community, land, and fresh produce that it offered. Curious about how many other community gardens were hiding in plain sight, they set out to discover as many as they could and quickly realized that there were dozens not too far away, if only one knew where to look. Troubled by food deserts, food waste, and a food system that has largely overlooked local producers and the power of community, they set out to make a difference. With just a handful of ideas and a vision for a better future, they entered their project into the EPICS (Engineering Projects in Community Service) program at ASU. Two teams were formed: one to build a water storage and drip irrigation system for Encounter Farm, and the other to develop this platform to help connect communities with their local food system. Like a seed planted in soil, with time, care, and collaboration, the Food Web began to grow.</p>
+      </div>
+    </section>
+    <div class="social-links">
+      <a href="https://www.instagram.com/foodweb.community" target="_blank">
+        <img src="assets/instagram-icon.svg" alt="Instagram">
+        foodweb.community
+      </a>
+  </footer>
+</body>
+
+</html>

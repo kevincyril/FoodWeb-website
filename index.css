@@ -1,0 +1,640 @@
+/* Global Reset and Base Styles */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #d2e8c9;
+    /* Light green background */
+}
+
+/* Navigation Bar Styles */
+.navbar {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: #12451d;
+    /* Dark green background */
+    color: white;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.navbar-links {
+    width: fit-content;
+}
+
+.navbar-links ul {
+    margin: 0px;
+    padding: 0px;
+    display: flex;
+}
+
+.navbar-links li {
+    list-style: none;
+}
+
+.navbar-links li a {
+    position: relative;
+    text-decoration: none;
+    color: white;
+    padding-left: 25px;
+    padding-right: 25px;
+    padding-top: 15px;
+    padding-bottom: 15px;
+    display: block;
+}
+
+.navbar-links li a::after {
+    content: '🌻';
+    position: absolute;
+    bottom: -3px;
+    left: 114%;
+    transform: translateX(-50%) scale(0);
+    transition: transform 0.3s ease;
+    z-index: 1;
+}
+
+.navbar-links li a::before {
+    content: '🌱';
+    position: absolute;
+    bottom: -10px;
+    Right: 93%;
+    transform: translateX(-50%) scale(0);
+    transition: transform 0.3s ease;
+    z-index: 1;
+}
+
+.navbar-links li a:hover::after {
+    transform: translateX(-50%) scale(1.5);
+    transition-delay: 0.2s;
+}
+
+
+.navbar-links li a:hover::before {
+    transform: translateX(-50%) scale(1.0);
+    transition-delay: 1s;
+}
+
+/* Navigation Hover Effect */
+.navbar-links li a:hover {
+    background-color: #d2e8c9;
+    color: #12451d;
+}
+
+.navbar-header {
+    display: none;
+    /* Hidden on desktop */
+}
+
+.navbar-toggle {
+    display: none;
+    /* Hidden on desktop */
+    cursor: pointer;
+    padding: 10px;
+}
+
+.navbar-toggle .bar {
+    display: block;
+    width: 25px;
+    height: 3px;
+    margin: 5px auto;
+    background-color: white;
+    transition: all 0.3s ease-in-out;
+}
+
+/* Global Link and List Styles */
+a {
+    text-decoration: none;
+}
+
+ul {
+    list-style-type: none;
+}
+
+/* Hero Section Styles */
+.hero-section {
+    position: relative;
+    background-image: url('pictures/IMG_7172.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 33vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1;
+}
+
+/* Semi-transparent overlay for hero title */
+.hero-overlay {
+    background-color: rgba(255, 255, 255, 0.7);
+    width: 380px;
+    height: 160px;
+    padding: 20px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 2;
+}
+
+.hero-title {
+    font-size: 48px;
+    color: #12451d;
+    text-align: center;
+}
+
+/* Main Content Layout */
+.main-content {
+    display: flex;
+    justify-content: center;
+    /* Creates space between mission and buttons */
+    padding-left: 75px;
+    padding-right: 75px;
+    background-color: #d2e8c9;
+    z-index: 2;
+}
+
+/* Mission Section Styles */
+.mission-section {
+    align-items: center;
+    width: 100%;
+    margin: auto;
+    color: #12451d;
+    font-family: 'Calcite', Avenir Next;
+    line-height: normal;
+}
+
+.mission-title {
+    font-size: 36px;
+    color: #12451d;
+}
+
+.mission-description {
+    font-size: 24px;
+    margin-bottom: 0px;
+    color: #2c4a34;
+    max-width: 850px;
+}
+
+/* Priority List Styles */
+
+.priorities-title {
+    font-size: 36px;
+    margin-bottom: 0px;
+    color: #12451d;
+}
+
+.priorities-list {
+    font-size: 19px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    /* list-style-type: disc; */
+    padding-left: 0;
+    flex-direction: column;
+}
+
+.priorities-list li {
+    margin-bottom: 12px;
+    color: #2c4a34;
+}
+
+/* Right Side Content Container 
+.right-content {
+    width: 35%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 20px;
+}
+*/
+
+/* Action Buttons Layout */
+.buttons-section {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 100%;
+    max-width: 420px;
+    /* Control maximum width of buttons*/
+    margin: auto;
+    padding-top: 0%;
+    padding-bottom: 8%;
+    padding-left: 20px;
+}
+
+/* Individual Button Styling */
+.styled-button {
+    display: flex;
+    align-items: center;
+    /* Center icon with text horizontally */
+    background-color: rgba(255, 255, 255, 0.56);
+    padding: 15px 15px 15px 25px;
+    border-radius: 5px;
+    color: #12451d;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.slack-button {
+    display: flex;
+    align-items: center;
+    color: #12451d;
+    background-color: rgba(255, 254, 225, 0.56);
+    padding: 15px 15px 15px 25px;
+    border-radius: 5px;
+}
+
+.button-icon {
+    width: 24px;
+    height: 24px;
+    margin: 0 15px 0 5px;
+    /* Space between icon and text */
+}
+
+/* Button Hover Effects */
+.styled-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    background-color: rgba(255, 255, 255, 0.8);
+    /* Slightly more opaque on hover */
+}
+
+.slack-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    background-color: rgba(2255, 254, 225, 0.884);
+    /* Slightly more opaque on hover */
+}
+
+/* Footer Section for Story and Social */
+.footer-section {
+    background-color: #d2e8c9;
+    /* Match main background or adjust as needed */
+    padding: 20px 50px;
+    margin-top: auto;
+    /* Push to bottom */
+}
+
+.story-logo {
+    width: 130px;
+    height: 130px;
+    margin-top: 0px;
+    margin-bottom: 20px;
+}
+
+.story-section {
+    text-align: center;
+    align-items: center;
+    margin: 0;
+    font-size: 18px;
+    margin-right: 150px;
+    margin-left: 150px;
+}
+
+.story-section h2 {
+    color: #12451d;
+    margin: 0;
+    font-size: 36px;
+}
+
+.story-section p {
+    color: #12451d;
+    margin-bottom: 10px;
+}
+
+.social-links {
+    margin-top: 50px;
+}
+
+.social-links a {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    color: #12451d;
+    font-size: 16px;
+}
+
+.social-links img {
+    width: 24px;
+    height: 24px;
+    margin-right: 10px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+
+    /* Hamburger menu visible ONLY on mobile */
+    .navbar-toggle {
+        display: block;
+        transform: scale(0.85);
+    }
+
+    /* Initially hide links on mobile */
+    .navbar-links {
+        display: none;
+        width: 100%;
+        transition: all 0.3s ease-in-out;
+    }
+
+    /* When menu is active */
+    .navbar-links.active {
+        display: flex;
+        flex-direction: column;
+
+    }
+
+    .navbar-links.active ul {
+        transform: scale(0.9);
+
+    }
+
+    .navbar {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 0;
+
+    }
+
+    .navbar-header {
+        width: 100%;
+        height: 40px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 0px 15px;
+    }
+
+    .navbar-links ul {
+        padding: 5px;
+        /* Reduced padding for navbar items */
+        font-size: 0.9rem;
+        /* Slightly smaller text */
+    }
+
+    .navbar-links li {
+        text-align: center;
+        width: 100%;
+    }
+
+    .navbar-links li a {
+        padding: 7px;
+        width: 100%;
+        display: block;
+    }
+
+    /* Animation for hamburger icon */
+    .navbar-toggle.active .bar:nth-child(1) {
+        transform: translateY(8px) rotate(45deg);
+    }
+
+    .navbar-toggle.active .bar:nth-child(2) {
+        opacity: 0;
+    }
+
+    .navbar-toggle.active .bar:nth-child(3) {
+        transform: translateY(-8px) rotate(-45deg);
+    }
+
+    /* Reduced margins for main content on mobile */
+    .main-content {
+        flex-direction: column;
+        padding-left: 40px;
+        /* Reduced from 75px */
+        padding-right: 40px;
+        /* Reduced from 75px */
+    }
+
+    /* Mission section margins */
+    .mission-section {
+        margin-top: 10px;
+        /* Smaller top margin */
+        margin-bottom: 10px;
+        /* Smaller bottom margin */
+    }
+
+    /* Hero section adjnt */
+    .hero-section {
+        height: 30vh;
+        /* Slightly smaller hero height */
+    }
+
+    .hero-overlay {
+        width: 300px;
+        /* Slightly smaller overlay */
+        height: 100px;
+        background-color: rgb(255, 255, 255, 0.65);
+    }
+
+    /* Gallery section margins */
+    .gallery-section {
+        max-width: 90%;
+        margin: 4rem auto;
+        /* Reduced from 2rem */
+        padding: 2rem 2rem;
+        /* Reduced from 2rem */
+    }
+
+    /* Footer section padding */
+    .footer-section {
+        padding: 15px 25px;
+        /* Reduced from 20px 50px */
+    }
+
+    /* Keep buttons section formatting */
+    .buttons-section {
+        max-width: 105%;
+        padding-top: 5%;
+        /* Reduced from 8.8% */
+        padding-bottom: 5%;
+        /* Reduced from 8% */
+        padding-left: 0;
+        padding-right: 0;
+    }
+
+
+}
+
+.gallery-section {
+    max-width: 100%;
+    margin: 4rem auto;
+    padding: 0 4rem;
+}
+
+.gallery-section h2 {
+    text-align: center;
+    margin-bottom: 1rem;
+    color: #12451d;
+}
+
+.gallery-container {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+    margin-bottom: 1rem;
+    /* Add space above the buttons/dots */
+}
+
+.gallery-track {
+    position: relative;
+    width: 100%;
+    height: 400px;
+    display: flex;
+}
+
+.gallery-slide {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    transition: opacity 0.5s ease-in-out;
+    cursor: pointer;
+}
+
+.gallery-slide.active {
+    opacity: 1;
+}
+
+.gallery-slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.gallery-btn {
+    background: #d2e8c9;
+    /* Match your theme green color */
+    color: rgba(18, 69, 29, 0.9);
+    border: none;
+    width: 32px;
+    height: 32px;
+    cursor: pointer;
+    border-radius: 50%;
+    font-size: 14px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 8px;
+}
+
+.gallery-btn:hover {
+    background: #c3d9bad9;
+}
+
+.gallery-dots {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.5rem;
+    margin-top: 0;
+}
+
+.dot {
+    width: 8px;
+    /* Smaller dots */
+    height: 8px;
+    /* Smaller dots */
+    border-radius: 50%;
+    background: rgba(18, 69, 29, 0.3);
+    /* Lighter version of your theme green */
+    cursor: pointer;
+}
+
+.dot.active {
+    background: rgba(18, 69, 29, 0.9);
+    /* Darker when active */
+}
+
+/* Container for buttons and dots together */
+.gallery-controls {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1rem 0;
+}
+
+/* Modal styles */
+.modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1000;
+    backdrop-filter: blur(8px);
+    background-color: rgba(0, 0, 0, 0.7);
+}
+
+.modal.active {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-content {
+    position: relative;
+    max-width: 90vw;
+    max-height: 90vh;
+}
+
+.modal-content img {
+    display: block;
+    max-width: 100%;
+    max-height: 90vh;
+    object-fit: contain;
+    border-radius: 4px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+}
+
+.modal-close {
+    position: absolute;
+    top: -40px;
+    right: -40px;
+    color: white;
+    font-size: 24px;
+    cursor: pointer;
+    background: none;
+    border: none;
+    padding: 8px;
+    opacity: 0.8;
+    transition: opacity 0.2s;
+}
+
+.modal-close:hover {
+    opacity: 1;
+}
+
+.modal-nav-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(255, 255, 255, 0);
+    color: white;
+    border: none;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.2s;
+}
+
+.modal-nav-btn:hover {
+    background: rgba(90, 97, 87, 0.5);
+}
+
+.modal-nav-btn.prev {
+    left: 20px;
+}
+
+.modal-nav-btn.next {
+    right: 20px;
+}

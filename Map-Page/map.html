@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
+  <title>Food Web</title>
+  <!-- <link rel="icon" type="image/x-icon" href="./assets/cake-logo.png"> -->
+  <link href="map.css" rel="stylesheet" />
+
+  <!--site icon-->
+  <link rel="icon" href="siteicon.ico" type="image/x-icon">
+  <meta property="og:image" content="siteicon.ico" type="image/x-icon" />
+
+  <!-- ArcGIS API for JavaScript CSS and JS files -->
+  <link rel="stylesheet" href="https://js.arcgis.com/4.31/esri/themes/light/main.css" />
+  <script src="https://js.arcgis.com/4.31/"></script>
+
+</head>
+
+<body>
+  <nav class="navbar">
+    <div class="navbar-header">
+      <div class="navbar-toggle">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </div>
+    </div>
+    <div class="navbar-links">
+      <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../Map-Page/map.html">Map</a></li>
+        <li><a href="../Connect-Page/connect.html">Calendar</a></li>
+        <li><a href="../Projects-Page/project.html">Projects</a></li>
+        <li><a href="../Educate-Page/educate.html">Educate</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero Section with Background Image -->
+  <div class="hero-section">
+    <div class="hero-overlay">
+      <h1 class="hero-title">Explore Your Local Food System!</h1>
+    </div>
+  </div>
+
+  <!-- Map Container -->
+  <!-- <div id="viewDiv">
+     </div> -->
+
+  <!-- Map Container -->
+  <div id="viewDiv">
+
+    <!-- HTML Buttons -->
+    <div id="buttonContainer">
+      <button id="produceButton" class="custom-button produce-button">Update my produce</button>
+      <button id="profileEditButton" class="custom-button profile-button">Edit my site profile</button>
+      <button id="newSiteButton" class="custom-button newSite-button">Add a new site</button>
+      <button id="removeSiteButton" class="custom-button removeSite-button">Remove an inactive site</button>
+    </div>
+
+    <!-- Produce Search Bar -->
+    <div id="produceSearchContainer">
+      <div class="search-wrapper">
+        <input type="text" id="produceInput" placeholder="Search for produce" maxlength="30" />
+        <button id="produceSearch-Button">
+          <!-- <img src="icons8-strawberry-48.png" alt="Search" /> -->
+        </button>
+        <button id="produceClear-Button">
+          <!-- <img src="icons8-x-48.png" alt="Clear"/> -->
+        </button>
+      </div>
+
+    </div>
+
+  </div>
+  <script src="map.js"></script>
+
+  <!-- HTML Buttons -->
+  <!-- <div id="buttonContainer">
+    <button id="produceButton" class="custom-button produce-button">Update my produce</button>
+    <button id="profileEditButton" class="custom-button profile-button">Edit my site profile</button>
+    <button id="newSiteButton" class="custom-button newSite-button">Add a new site</button>
+    <button id="removeSiteButton" class="custom-button removeSite-button">Remove an inactive site</button>
+   </div> -->
+
+  <!--Produce Form-->
+  <div id="producePopup" class="popup-overlay">
+    <div class="popup-content">
+      <span class="close-btn">&times;</span>
+      <h2>Update Produce</h2>
+
+      <!-- Dropdown to select the layer to query -->
+      <label for="layerSelect">Select your site type:</label>
+      <select id="layerSelect">
+        <option value="gardensLayer">Community Garden</option>
+        <option value="farmsLayer">Local Farm</option>
+      </select>
+
+      <div>
+        <label for="siteIDInput">Enter Site ID:</label>
+        <input type="text" id="siteIDInput" placeholder="Site ID" maxlength="15" />
+      </div>
+      <button id="lookupBtn">Search</button>
+      <p><span id="email">Please email f.w.connect.planning@gmail.com to request your site ID if you are a garden or
+          farm and didn't receive an email with your site ID.</span></p>
+      <div id="produceForm" style="display:none;">
+        <h3>Hello <span id="siteName"></span>!</h3>
+        <p><span id="produceInstructions"><b>Please enter each item in the following format:</b><br>Produce Name, cost
+            (date range of availability)<br>Ex:<br>Watermelons, free (4/3 - 4/30)<br>Carrots, $3/lb (5/1 - 5/30)</span>
+        </p>
+        <textarea name="message" id="newProduce" rows="15" cols="40" maxlength="200"></textarea>
+        <button id="updateBtn">Submit</button>
+      </div>
+    </div>
+  </div>
+
+</body>
+
+</html>
